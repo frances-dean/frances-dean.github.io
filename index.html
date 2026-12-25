@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Franny Dean</title>
+
+  <style>
+    :root {
+      --bg: #fdfdfb;
+      --text: #242424;
+      --muted: #525c65;
+      --heading: #1c2833;
+      --rule: #d8dee4;
+      --link: #1f4e79;
+      --link-underline: rgba(31, 78, 121, 0.35);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+      font-size: 16.5px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    main {
+      max-width: 700px;
+      margin: 56px auto 84px;
+      padding: 0 24px;
+    }
+
+    a {
+      color: var(--link);
+      text-decoration: underline;
+      text-decoration-color: var(--link-underline);
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      text-decoration-color: var(--link);
+    }
+
+    /* Header */
+    header {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 36px;
+    }
+
+    header img {
+      width: 165px;
+      height: auto;
+      border-radius: 4px;
+      display: block;
+      flex-shrink: 0;
+    }
+
+    h1 {
+      font-size: 2rem;
+      font-weight: 600;
+      margin: 0 0 6px;
+      color: var(--heading);
+      line-height: 1.2;
+    }
+
+    .subtitle {
+      font-size: 1.1rem;
+      font-style: italic;
+      color: var(--muted);
+      margin: 0;
+      line-height: 1.5;
+    }
+
+    /* Sections */
+    section {
+      margin-top: 36px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: var(--heading);
+      margin: 0 0 14px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--rule);
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    p:last-child {
+      margin-bottom: 0;
+    }
+
+    ul {
+      margin: 8px 0 16px;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    li:last-child {
+      margin-bottom: 0;
+    }
+
+    .plain-list {
+      list-style: none;
+      padding-left: 0;
+      margin: 0;
+    }
+
+    .plain-list li {
+      margin-bottom: 12px;
+    }
+
+    /* Contact info */
+    .info {
+      display: grid;
+      grid-template-columns: max-content 1fr;
+      gap: 4px 18px;
+      margin: 18px 0 0;
+    }
+
+    .info dt {
+      font-weight: 600;
+      color: var(--heading);
+    }
+
+    .info dd {
+      margin: 0;
+    }
+
+    /* Institutional accents */
+    .berkeley { color: #003262; font-weight: 600; }
+    .williams { color: #500082; font-weight: 600; }
+    .ihme     { color: #1b6b3a; font-weight: 600; }
+
+    @media (max-width: 600px) {
+      main {
+        margin: 32px auto 56px;
+      }
+
+      header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 16px;
+      }
+
+      header img {
+        width: 145px;
+      }
+
+      .info {
+        grid-template-columns: 1fr;
+        gap: 2px;
+      }
+
+      .info dt {
+        margin-top: 8px;
+      }
+
+      .info dt:first-child {
+        margin-top: 0;
+      }
+    }
+  </style>
+
+  <script id="MathJax-script" async
+          src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+</head>
+
+<body>
+  <main>
+    <header>
+      <img id="randomPhoto" src="" alt="Franny Dean">
+      <div>
+        <h1>Franny Dean</h1>
+        <p class="subtitle">
+          University of California, <em>Berkeley</em><br>
+          University of California, <em>San Francisco</em>
+        </p>
+      </div>
+    </header>
+
+    <section id="about">
+      <h2>About</h2>
+      <p>
+        I am a PhD student working in machine learning for healthcare at
+        <span class="berkeley">UC Berkeley</span> (and <span class="berkeley">UCSF</span>),
+        where I work with <a href="https://alaa-lab.com/pages/people/ahmed.html">Ahmed Alaa, PhD</a>
+        and <a href="https://ziadobermeyer.com/">Ziad Obermeyer, MD</a>.
+        I obtained a BA in mathematics from <span class="williams">Williams College</span> in 2019,
+        where I got to study tropical algebraic geometry &#127796; with
+        <a href="https://sites.williams.edu/10rem/">Ralph Morisson, PhD</a> (<em>pure math</em>).
+        After Williams, I worked under <a href="https://depts.washington.edu/healthms/people/lisa-force/">Lisa Force, MD</a>,
+        modeling global cancer trends &#127757; with the
+        <span class="ihme">Institute for Health Metrics and Evaluation</span> through 2025
+        (<em>applied stats, ML</em>). I started at Berkeley as a mathematics PhD student in 2021,
+        obtained an MA in mathematics in 2024, then transferred to
+        <a href="https://computationalhealth.ucsf.edu">Computational Precision Health</a> (<em>applied ML</em>).
+        I am grateful for the support of the NSF-GRFP since 2022.
+      </p>
+
+      <dl class="info">
+        <dt>Email</dt>
+        <dd>frances_dean [at] berkeley [dot] edu</dd>
+
+        <dt>Office</dt>
+        <dd><a href="https://ridewithgps.com/routes/4194121?lang=en">Hawk Hill &#128690;</a></dd>
+
+        <dt>Office Hours</dt>
+        <dd>None (Fall 2026)</dd>
+
+        <dt>Pronouns</dt>
+        <dd>she/her/hers</dd>
+
+        <dt>A Sparse GitHub</dt>
+        <dd><a href="https://github.com/frances-dean">Here</a></dd>
+      </dl>
+    </section>
+
+    <section id="research">
+      <h2>Research</h2>
+      <p><strong>Current:</strong></p>
+      <ul>
+        <li>I am interested in understanding and predicting the late and secondary impacts of cancer and its treatments. My PhD focuses on cancer treatment risk to cardiovascular health (i.e. <em>cardio-oncology</em> &#129728;, &#128001;).</li>
+        <li>I about excited about causal inference &rarr; especially what we can (<em>and cannot</em>) say with AI surrogates (for the above and beyond).</li>
+        <li>I frequently use longitudinal electronic health records &#128200; &#128197; and ECGs &#x26A1;.</li>
+        <li>I am also interested in and have worked on digital twins and mechanistic modeling. &#129302; &#128111;</li>
+      </ul>
+      <p>
+        <strong>Past</strong> (&rarr; See <a href="https://scholar.google.com/citations?user=Y04UhM4AAAAJ">Google Scholar Link</a>)
+      </p>
+    </section>
+
+    <section id="teaching">
+      <h2>Teaching</h2>
+      <ul class="plain-list">
+        <li><strong>Spring 2025:</strong> Teaching Assistant for UC Berkeley PH 132: Artificial Intelligence for Health and Healthcare with Ziad Obermeyer, MD.</li>
+        <li><strong>Summer 2023:</strong> Instructor of Record for UC Berkeley Math 110: Abstract Linear Algebra. <a href="math_110.html">Click <em>Here</em> for Course Materials.</a></li>
+        <li><strong>Spring 2022:</strong> Teaching Assistant for UC Berkeley Math 54: Linear Algebra and Differential Equations with Alex Paulin, PhD.</li>
+        <li><strong>Fall 2021:</strong> Teaching Assistant for UC Berkeley Math 54: Linear Algebra and Differential Equations with Katrin Wehrheim, PhD.</li>
+      </ul>
+    </section>
+
+    <section id="misc">
+      <h2>Misc.</h2>
+      <ul class="plain-list">
+        <li><a href="https://huggingface.co/spaces/alaa-lab/Med-Real2Sim">Simulation I built for our digital twins NeurIPS 2024 paper.</a></li>
+        <li><a href="jacket.html">Should I wear a jacket today on hawk hill?</a></li>
+        <li><a href="https://www.giantcelltumor.org/uploads/1/3/5/7/135702737/gct-2026-faq.pdf">Giant Cell Tumor of Bone FAQ (<em>Co-authored with Sydney Stern</em>)</a></li>
+        <li><a href="Outset_Lectures.pdf">Outset Program Slides (<em>3 hour workshop for High Schoolers Summer 2026</em>)</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <script>
+    function showAbs(id) {
+      var x = document.getElementById('paper' + id);
+      if (x.style.display === "none") {
+        x.style.display = "block";
+      } else {
+        x.style.display = "none";
+      }
+    }
+
+    const photos = [
+      { src: "IMG_7010.jpeg", weight: 1.0 },
+      { src: "DSCF0183-Edit.jpeg", weight: 0.0 },
+      { src: "IMG_6153_edit.jpeg", weight: 0.0 }
+    ];
+
+    const total = photos.reduce((sum, p) => sum + p.weight, 0);
+    let rand = Math.random() * total;
+    let chosen;
+    for (const p of photos) {
+      if (rand < p.weight) {
+        chosen = p.src;
+        break;
+      }
+      rand -= p.weight;
+    }
+
+    document.getElementById("randomPhoto").src = chosen;
+  </script>
+</body>
+</html>
